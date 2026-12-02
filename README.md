@@ -1,3 +1,5 @@
+![TENEMOGRA logo](https://raw.githubusercontent.com/hsayama/tenemogra/refs/heads/main/tenemogra-logo-cropped-transparent.png)
+
 # TENEMOGRA
 ## Temporal Network Modeling with Graph Rewriting
 
